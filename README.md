@@ -1,5 +1,4 @@
-# PATS-UIENet
-# A Semi-supervised Physics-Aware Triple-Stream Underwater Image Enhancement Network
+# A Semi-supervised Physics-Aware Triple-Stream Underwater Image Enhancement Network (PATS-UIENet)
 
 This repository contains the official implementation of the following paper:
 > **A Semi-supervised Physics-Aware Triple-Stream Underwater Image Enhancement Network**<br>
