@@ -1,0 +1,12 @@
+name: "PATS_UIEB"
+model_name: "pats-uienet"
+num_epochs: 1000
+batch_size: 12
+lr: 0.0001
+weight_decay: 0.0
+img_size: 256
+rev_weight: 0.1
+a_weight: 0.0005
+pred2_weight: 0.001
+model_file: "models.pats_model.UNet"
+lr_decay: "None"
