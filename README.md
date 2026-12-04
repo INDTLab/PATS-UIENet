@@ -12,7 +12,7 @@ This repository contains the official implementation of the following paper:
 Use this line to train the model
 
 ```
-    python3 train.py --cuda_id 0 --exp ./experiment/xxx.yml
+python3 train.py --cuda_id 0 --exp ./experiment/xxx.yml
 ```
 
 ### Test:
@@ -20,5 +20,16 @@ Use this line to train the model
 Use this line to predict results
 
 ```
-    python3 predict.py --cuda_id 0 --exp ./experiment/xxx.yml
+python3 predict.py --cuda_id 0 --exp ./experiment/xxx.yml
+```
+
+## Citation
+If you find our repo useful for your research, please cite us:
+```
+@article{xu2023semi,
+  title={A semi-supervised physics-aware triple-stream underwater image enhancement network},
+  author={Xu, Shixuan and Qi, Hao and Wang, Wei and Huang, Chao and Wen, Jie and Dong, Junyu and Dong, Xinghui},
+  journal={arXiv preprint arXiv:2307.11470},
+  year={2023}
+}
 ```
